@@ -1,6 +1,6 @@
 # cat-sound-clustering
 
-Blog Style Maker Project
+( Overview  +  Detail blog) 
 
 - Started off with curiosity 'Is a siamese cat really vocal?' as common explaination of the breed says. 
 - Then 'How much various sounds siamese cat makes and why?'
