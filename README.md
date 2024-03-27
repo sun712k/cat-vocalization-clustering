@@ -7,3 +7,17 @@ The primary objective of this project is to discern the various distinct vocaliz
 While cats produce various sounds such as purring, chirping, trilling, and hissing, this project focuses solely on investigating meow sounds. The goal is to determine how many distinct meows my indoor cat produces on an ordinary day. A total of 17 hours of cat vocalizations were recorded, encompassing nearly a full day's worth of activity excluding sleeping hours. The raw audio recordings were subsequently segmented into individual meows, resulting in a dataset comprising 376 distinct audio files. Additionally, an Excel spreadsheet was utilized to store the file names along with contextual information for potential further analysis. 
 
 ### Model and Evaluation
+
+
+| Method         | Number of Clusters | Silhouette Score | Calinski-Harabasz Score |
+|----------------|--------------------|------------------|-------------------------|
+| K-means        |        22          |       0.14       |          114.45         |
+| Hierarchical   |        11          |       0.17       |          173.56         |
+| MeanShift      |        20          |       0.35       |           41.85         |
+
+
+Initially, K-means clustering was employed as a preliminary approach to gain insights into the data's general patterns. However, further evaluation revealed that traditional clustering metrics like silhouette score and Davies-Bouldin score were not indicative of the clustering quality, especially given the unique characteristics of the dataset. Calinski-Harabasz Score, suggested that Hierarchical clustering performed comparatively better in defining clusters. However, upon closer inspection of the audio samples within clusters, it was found that none of the clustering methods provided satisfactory results. Many sounds within clusters seem dissimilar, and the clustering did not accurately capture the diversity of vocalizations exhibited by the cats.
+
+
+To validate the clustering efficacy, manual identification of similar sounds was performed. Surprisingly, it was observed that all clustering methods consistently grouped manually identified similar sounds into the same clusters. Consequently, a criterion was established to designate sounds as distinct only if all clustering methods unanimously agreed on their categorization.
+The analysis identified 11 distinct sounds out of a total of 43 audio files that were unanimously agreed upon by all clustering methods. However, several sounds within clusters exhibited differences, indicating the need for improved clustering methods or feature extraction techniques.
