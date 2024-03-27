@@ -13,7 +13,7 @@ While cats produce various sounds such as purring, chirping, trilling, and hissi
 ### Model and Evaluation
 Initially, K-means clustering was employed as a preliminary approach to gain insights into the data's general patterns. However, further evaluation revealed that traditional clustering metrics like silhouette score and Davies-Bouldin score were not indicative of the clustering quality, especially given the unique characteristics of the dataset. Calinski-Harabasz Score, suggested that Hierarchical clustering performed comparatively better in defining clusters. However, upon closer inspection of the audio samples within clusters, it was found that none of the clustering methods provided satisfactory results. Many sounds within clusters seem dissimilar, and the clustering did not accurately capture the diversity of vocalizations exhibited by the cats.
 
-<img src="https://github.com/sun712k/cat-vocalization-clustering/blob/main/image/Kmeans_cluster.png" alt="Image" width="60%">
+<img src="https://github.com/sun712k/cat-vocalization-clustering/blob/main/image/Kmeans_cluster.png" alt="Image" width="70%">
 <img src="https://github.com/sun712k/cat-vocalization-clustering/blob/main/image/Hierarchy_dendrogram.png" alt="Image" width="70%">
 
 To validate the clustering efficacy, manual identification of similar sounds was performed. Surprisingly, it was observed that all clustering methods consistently grouped manually identified similar sounds into the same clusters. Consequently, a criterion was established to designate sounds as distinct only if all clustering methods unanimously agreed on their categorization.
