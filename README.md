@@ -20,4 +20,7 @@ Initially, K-means clustering was employed as a preliminary approach to gain ins
 
 
 To validate the clustering efficacy, manual identification of similar sounds was performed. Surprisingly, it was observed that all clustering methods consistently grouped manually identified similar sounds into the same clusters. Consequently, a criterion was established to designate sounds as distinct only if all clustering methods unanimously agreed on their categorization.
-The analysis identified 11 distinct sounds out of a total of 43 audio files that were unanimously agreed upon by all clustering methods. However, several sounds within clusters exhibited differences, indicating the need for improved clustering methods or feature extraction techniques.
+
+
+### Conclusion
+The final voting clustering identified 11 distinct sounds out of a total of 43 audio files that were unanimously agreed upon by all clustering methods. However, several sounds within clusters exhibited differences, indicating the need for improved clustering methods or feature extraction techniques. Moving forward, further data collection efforts will be undertaken to enhance the clustering performance. Additionally, alternative methods for feature extraction and dimensionality reduction such as t-SNE, can be explored to better capture the underlying patterns in the data. Continued research and experimentation are essential for developing robust methodologies for categorizing and understanding the complexity of cat vocalizations.
