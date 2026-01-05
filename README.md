@@ -1,4 +1,4 @@
-# Cat Vocalizations Clustering: Exploring the Diversity of Cat Meows
+# Unsupervised Audio Clustering: Exploring the Diversity of Cat Meows
 
 <img src="https://github.com/sun712k/cat-vocalization-clustering/blob/main/image/Spectogram.png" alt="Image" width="50%">
 
